@@ -1,0 +1,139 @@
+{
+  "accuracy": 0.9835,
+  "precision": 0.9744,
+  "recall": 0.8906,
+  "f1_score": 0.9306,
+  "confusion_matrix": [
+    [
+      900,
+      3
+    ],
+    [
+      14,
+      114
+    ]
+  ],
+  "dataset": {
+    "name": "SMS Spam Collection (UCI Machine Learning Repository)",
+    "total_raw": 5572,
+    "duplicates_removed": 414,
+    "total_unique": 5158,
+    "ham_count": 4516,
+    "spam_count": 642,
+    "train_size": 4127,
+    "test_size": 1031,
+    "vocabulary_size": 3000
+  },
+  "model_info": {
+    "algorithm": "Multinomial Naive Bayes",
+    "vectorizer": "TF-IDF Vectorizer",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 3000,
+    "alpha": 0.2,
+    "test_size_ratio": 0.2,
+    "random_state": 42
+  },
+  "top_spam_features": [
+    [
+      "[URL link]",
+      5.424
+    ],
+    [
+      "claim",
+      5.288
+    ],
+    [
+      "prize",
+      5.157
+    ],
+    [
+      "[Number] now",
+      5.105
+    ],
+    [
+      "[Number] prize",
+      4.697
+    ],
+    [
+      "[Number] cash",
+      4.651
+    ],
+    [
+      "ppm",
+      4.645
+    ],
+    [
+      "guaranteed",
+      4.602
+    ],
+    [
+      "tones",
+      4.572
+    ],
+    [
+      "tone",
+      4.534
+    ],
+    [
+      "[Number] claim",
+      4.487
+    ],
+    [
+      "cs",
+      4.473
+    ]
+  ],
+  "top_ham_features": [
+    [
+      "lor",
+      4.055
+    ],
+    [
+      "oh",
+      3.814
+    ],
+    [
+      "later",
+      3.729
+    ],
+    [
+      "lol",
+      3.626
+    ],
+    [
+      "ask",
+      3.624
+    ],
+    [
+      "doing",
+      3.519
+    ],
+    [
+      "really",
+      3.463
+    ],
+    [
+      "home",
+      3.411
+    ],
+    [
+      "sure",
+      3.402
+    ],
+    [
+      "said",
+      3.391
+    ],
+    [
+      "da",
+      3.389
+    ],
+    [
+      "fine",
+      3.35
+    ]
+  ]
+}
